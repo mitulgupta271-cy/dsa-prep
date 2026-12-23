@@ -36,9 +36,9 @@
 
 ### 📊 Submission Statistics
 - **Language:** `cpp`
-- **Runtime:** `0 ms`
-- **Memory:** `N/A`
-- **Submission Date:** Wed, 23 Dec 2026 12:59:06 GMT
+- **Runtime:** `1 ms` (Beats **20.64%**)
+- **Memory:** `8.54 MB` (Beats **20.64%**)
+- **Submission Date:** Wed, 23 Dec 2026 14:10:32 GMT
 
 ---
 *Auto-synced with [LeetGitSyncPro](https://synccode-pro.pages.dev/)*
